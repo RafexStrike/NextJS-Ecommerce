@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen bg-gradient-dark-purple text-base-content;
+}
+
+.container {
+  @apply mx-auto px-4 max-w-7xl;
+}

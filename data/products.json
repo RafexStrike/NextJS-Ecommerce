@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Nebula Headphones",
+    "description": "Over-ear, noise-cancelling headphones.",
+    "price": 129.99,
+    "details": "Experience crystal clear audio with our premium Nebula Headphones. Features active noise cancellation, 30-hour battery life, and plush memory foam ear cushions. Perfect for music enthusiasts and professionals alike."
+  },
+  {
+    "id": "2",
+    "name": "Aurora Keyboard",
+    "description": "Mechanical keyboard with RGB.",
+    "price": 89.99,
+    "details": "The Aurora Keyboard features Cherry MX switches, customizable RGB backlighting, and a durable aluminum frame. Includes multimedia controls and USB passthrough for maximum convenience."
+  },
+  {
+    "id": "3",
+    "name": "Lunar Mouse",
+    "description": "Ergonomic wireless mouse.",
+    "price": 49.99,
+    "details": "The Lunar Mouse combines comfort with precision. Features a 16000 DPI sensor, ergonomic design, and 6 programmable buttons. Wireless freedom with up to 70 hours of battery life."
+  },
+  {
+    "id": "4",
+    "name": "Stellar Monitor",
+    "description": "27\" 144Hz IPS monitor.",
+    "price": 249.99,
+    "details": "Immerse yourself in the Stellar Monitor's 27-inch IPS display. Features 1ms response time, HDR support, and AMD FreeSync technology. Perfect for gaming and content creation."
+  },
+  {
+    "id": "5",
+    "name": "Orbit Charger",
+    "description": "65W USB-C fast charger.",
+    "price": 29.99,
+    "details": "The Orbit Charger delivers 65W of power through USB-C PD. Compatible with laptops, tablets, and phones. Features GaN technology for efficient, cool operation."
+  },
+  {
+    "id": "6",
+    "name": "Comet Backpack",
+    "description": "Water-resistant laptop backpack.",
+    "price": 59.99,
+    "details": "The Comet Backpack protects your tech with water-resistant materials and padded compartments. Features dedicated laptop sleeve up to 15\", tablet pocket, and hidden security pocket."
+  }
+]
