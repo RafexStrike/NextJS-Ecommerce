@@ -1,4 +1,6 @@
 import { Inter } from 'next/font/google';
+import Link from 'next/link';
+
 import { getServerSession } from 'next-auth';
 import { authOptions } from '../lib/auth';
 import { headers } from 'next/headers';
@@ -13,20 +15,20 @@ async function NavBar() {
     <div className="navbar bg-base-200/50 backdrop-blur-sm">
       <div className="container">
         <div className="flex-1">
-          <a href="/" className="btn btn-ghost text-xl">BengalTech</a>
+          <Link href="/" className="btn btn-ghost text-xl">BengalTech</Link>
         </div>
         <div className="flex-none">
           <ul className="menu menu-horizontal px-1">
-            <li><a href="/products">Products</a></li>
+            <li><Link href="/products">Products</Link></li>
             {session ? (
               <>
-                <li><a href="/dashboard/add-product">Add Product</a></li>
+                <li><Link href="/dashboard/add-product">Add Product</Link></li>
                 <li><form action="/api/auth/signout" method="post">
                   <button type="submit">Logout</button>
                 </form></li>
               </>
             ) : (
-              <li><a href="/login">Login</a></li>
+              <li><Link href="/login">Login</Link></li>
             )}
           </ul>
         </div>
