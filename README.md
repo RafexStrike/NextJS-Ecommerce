@@ -1,4 +1,4 @@
-# TechStore - Next.js 15 E-commerce Demo
+# BengalTech - Next.js 15 E-commerce Demo
 
 A modern e-commerce demo built with Next.js 15 (App Router), featuring product listing, authentication, and protected product management.
 
@@ -55,43 +55,6 @@ A modern e-commerce demo built with Next.js 15 (App Router), featuring product l
 
 5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Setting up Google Authentication
 
-1. Go to the [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a new project or select an existing one
-3. Enable the Google+ API
-4. Go to Credentials → Create Credentials → OAuth 2.0 Client ID
-5. Add authorized redirect URI: `http://localhost:3000/api/auth/callback/google`
-6. Copy the Client ID and Client Secret to your `.env.local`
 
-## Development Scripts
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm start` - Start production server
-
-## Demo Login
-
-For demonstration purposes, you can use any email/password combination in the credentials login form. This is strictly for demo purposes and should be replaced with proper authentication in a production environment.
-
-## Deployment
-
-This project is ready to deploy on Vercel:
-
-1. Push your code to GitHub
-2. Import the repository in Vercel
-3. Add the environment variables in Vercel's dashboard
-4. Deploy!
-
-Remember to:
-- Add your production domain to Google OAuth authorized redirect URIs
-- Set `NEXTAUTH_URL` to your production URL
-- Generate a strong `NEXTAUTH_SECRET`
-
-## License
-
-MIT
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.

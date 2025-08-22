@@ -11,7 +11,7 @@ export default async function Home() {
       <section className="hero rounded-lg bg-base-200">
         <div className="hero-content text-center py-16">
           <div className="max-w-md">
-            <h1 className="text-5xl font-bold">Welcome to TechStore</h1>
+            <h1 className="text-5xl font-bold">Welcome to BengalTech</h1>
             <p className="py-6">
               Discover premium tech products for your everyday needs. From audio gear to computing accessories,
               we've got you covered.

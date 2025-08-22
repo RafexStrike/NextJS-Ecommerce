@@ -1,76 +1,27 @@
 'use client';
 
 import { signIn } from 'next-auth/react';
-import { useState } from 'react';
 
 export default function LoginPage() {
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
-
-  const handleDemoLogin = async (e) => {
-    e.preventDefault();
-    try {
-      await signIn('credentials', {
-        email,
-        password,
-        callbackUrl: '/products',
-      });
-    } catch (error) {
-      console.error('Login failed:', error);
-    }
-  };
-
   return (
     <div className="max-w-md mx-auto">
       <div className="card bg-base-200 shadow-xl">
-        <div className="card-body">
-          <h1 className="card-title text-2xl mb-6">Login</h1>
+        <div className="card-body text-center">
+          <h1 className="text-2xl font-bold mb-6">Welcome to BengalTech</h1>
+          <p className="mb-6">Please sign in to continue</p>
           
           <button
             onClick={() => signIn('google', { callbackUrl: '/products' })}
-            className="btn btn-primary mb-6"
+            className="btn btn-primary w-full"
           >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="w-5 h-5 mr-2">
+              <path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/>
+            </svg>
             Sign in with Google
           </button>
           
-          <div className="divider">OR</div>
-          
-          <form onSubmit={handleDemoLogin} className="space-y-4">
-            <div className="form-control">
-              <label className="label">
-                <span className="label-text">Email</span>
-              </label>
-              <input
-                type="email"
-                placeholder="Enter any email"
-                className="input input-bordered"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-              />
-            </div>
-            
-            <div className="form-control">
-              <label className="label">
-                <span className="label-text">Password</span>
-              </label>
-              <input
-                type="password"
-                placeholder="Enter any password"
-                className="input input-bordered"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                required
-              />
-            </div>
-            
-            <button type="submit" className="btn btn-secondary w-full">
-              Demo Login
-            </button>
-          </form>
-          
-          <p className="text-sm text-center mt-4">
-            Demo mode: Any email/password combination will work
+          <p className="text-sm mt-4 text-base-content/70">
+            Secure authentication powered by Google
           </p>
         </div>
       </div>

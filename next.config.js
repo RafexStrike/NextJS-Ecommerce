@@ -1,9 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    // Enable App Router
-    appDir: true,
-  },
+  // App Router is stable in Next.js 15
+  experimental: {},
 }
 
 module.exports = nextConfig

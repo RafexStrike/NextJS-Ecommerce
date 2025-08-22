@@ -40,5 +40,12 @@
     "description": "Water-resistant laptop backpack.",
     "price": 59.99,
     "details": "The Comet Backpack protects your tech with water-resistant materials and padded compartments. Features dedicated laptop sleeve up to 15\", tablet pocket, and hidden security pocket."
+  },
+  {
+    "id": "7",
+    "name": "Headphone",
+    "description": "Bass Boosted ",
+    "details": "Bass Boosted, 3mm Jack",
+    "price": 100.99
   }
 ]
